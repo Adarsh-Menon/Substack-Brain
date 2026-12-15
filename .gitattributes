@@ -1,0 +1,8 @@
+# Store and check out text files with LF everywhere (also on Windows),
+# so Makefile recipes, SQL and Python behave the same in Docker/Linux.
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
